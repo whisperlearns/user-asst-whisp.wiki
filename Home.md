@@ -1,3 +1,3 @@
 Welcome to the user-asst-whisp wiki!
 
-![](https://github.com/whisperlearns/user-asst-whisp/blob/main/DSC_1114.JPG)
+![Personal photo taken in summer 2022 by owner of repository. It's a pathway through a garden in Kobe, Japan.](https://github.com/whisperlearns/user-asst-whisp/blob/main/DSC_1114.JPG)
