@@ -10,4 +10,4 @@
 
 # Introduction
 ## Explanation of the content.
-This is 
+This is a practice portfolio to perfect my Github skills. I will be sharing this with potential employers. よろしくお願いします。
