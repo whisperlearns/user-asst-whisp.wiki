@@ -8,4 +8,10 @@ What follows is practice for me to perfect a portfolio to share with potential e
 
 # Main Thing
 
-# Sub-main Thing
+|Things to expect | Description of things to expect |
+---|---|
+|Thing 1| Lots of headers, lists, and links.|
+|Thing 2| Lots of experimentation with formatting.|
+|Thing 3| ~Aesthetic~|
+
+# Sub-main Thing2
