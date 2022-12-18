@@ -12,11 +12,11 @@
 ## Explanation of the content.
 This is a practice portfolio to perfect my Github skills. I will be sharing this with potential employers. よろしくお願いします。
 You'll find:
-An example table of contents
-A mailing link
-A web link
-A photo
-A chart
-...And other items of interest as we progress.
+* An example table of contents
+* A mailing link
+* A web link
+* A photo
+* A chart
+* ...And other items of interest as we progress.
 
 # Content examples
