@@ -2,8 +2,8 @@
 
 ![Personal photo taken in summer 2022 by owner of repository. It's a pathway through a garden in Kobe, Japan.](https://github.com/whisperlearns/user-asst-whisp/blob/main/DSC_1114.JPG)
 
-## Click through to read further.
-
 #Table of Contents:
-1. [Topic title](#topic-title)
-2. [Topic subtitle](#topic-subtitle)
+1. [Introduction](#topic-title)
+2. [Content examples](#topic-subtitle)
+3. [Advanced content examples](#topic-sub-subtitle)
+4. [Final thoughts](#we-did-it-lads)
