@@ -4,10 +4,12 @@
 
 #Table of Contents:
 1. [Introduction](#Introduction)
-2. [Content examples](#topic-subtitle)
+2. [Content examples](#Content-examples)
 3. [Advanced content examples](#topic-sub-subtitle)
 4. [Final thoughts](#we-did-it-lads)
 
 # Introduction
 ## Explanation of the content.
 This is a practice portfolio to perfect my Github skills. I will be sharing this with potential employers. よろしくお願いします。
+
+# Content examples
