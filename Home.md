@@ -32,4 +32,12 @@ Today's music choice is: [History Maker by Dean Fujioka](https://www.youtube.com
 
 ## A chart
 
+### Things I'm good at 
+|Point | Details |
+---|---
+|Organization | Look at this chart. Gorgeous.|
+|Typing quickly. | 120 wpm on average.|
+|Getting to the point.| Listen, we're here to show off my skills. Here they are. Whoo.|
+|Hire me.| You heard me.|
+
 ## Other items of interest
